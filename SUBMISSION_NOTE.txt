@@ -1,0 +1,4 @@
+Upload Project_Report.docx in the Yuva Internship 'Upload your report file' field.
+Paste your GitHub repository URL in the GitHub project URL field after uploading this folder to your own GitHub repository.
+Paste or adapt the report description in the 200-word description box. The report document is more detailed than the 200-word box.
+The ZIP contains source code, tests, GitHub Actions workflow, README, and the detailed DOCX report.
